@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronald Lyncon (@lyncondesigner) | VideoMaker & Graphic Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased selection:bg-cyan-500 selection:text-white">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-40 glass-card border-b border-theme">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <a href="#" class="font-display font-bold text-xl tracking-tight flex items-center gap-2.5 text-theme-primary">
+                <span class="w-9 h-9 rounded-xl btn-gradient flex items-center justify-center text-white text-sm font-bold shadow-md">RL</span>
+                <span>Lyncon<span class="text-cyan-400">.rec</span></span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm text-theme-secondary">
+                <a href="#servicos" class="hover:text-cyan-400 transition">Especialidades</a>
+                <a href="#portfolio" class="hover:text-cyan-400 transition">Portfólio & Nichos</a>
+                <a href="#contato" class="hover:text-cyan-400 transition">Contato</a>
+                <a href="#orcamento" class="hover:text-cyan-400 transition">Orçamento</a>
+            </nav>
+
+            <div class="flex items-center gap-2.5">
+                <button id="theme-toggle" onclick="toggleTheme()" type="button" aria-label="Alternar tema claro ou escuro"
+                    class="theme-toggle-btn px-3 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5">
+                    <span id="theme-icon">☀️</span>
+                    <span id="theme-label" class="hidden sm:inline">Light</span>
+                </button>
+                <a href="#orcamento" class="px-4 py-2 rounded-xl btn-gradient font-semibold text-sm shadow-lg">
+                    Orçamento
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 relative overflow-hidden hero-bg">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full theme-badge text-xs font-medium mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>🇧🇷🇵🇹 Brasil &amp; Portugal • Video Editor &amp; Graphic Designer</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl font-bold tracking-tight mb-6 leading-tight text-theme-primary">
+                Edição de Vídeo, Flyers e Criativos <br class="hidden sm:block">
+                <span class="gradient-text">de alto impacto visual.</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-theme-secondary text-base sm:text-lg mb-10 leading-relaxed">
+                Olá, sou <strong class="text-theme-primary">Ronald Lyncon</strong> (<a href="https://www.instagram.com/lyncondesigner?gwpx=cTF6NnRjYXNpcHU%3D&utm_source=qr" target="_blank" rel="noopener" class="text-cyan-400 hover:underline">@lyncondesigner</a>). Produzo edições dinâmicas de vídeo, flyers esportivos e materiais gráficos estratégicos para atletas, campeonatos, marcas e negócios locais.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#orcamento" class="w-full sm:w-auto px-8 py-3.5 rounded-xl btn-gradient font-semibold shadow-xl">
+                    Solicitar Orçamento
+                </a>
+                <a href="https://www.behance.net/ymto" target="_blank" rel="noopener"
+                   class="w-full sm:w-auto px-8 py-3.5 rounded-xl glass-card text-theme-primary font-medium hover:border-cyan-400/50 transition">
+                    Ver Portfólio no Behance ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços (VideoMaker & Design) -->
+    <section id="servicos" class="py-20 px-4 sm:px-6 border-t border-theme">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Produção Audiovisual &amp; Visual</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2 mb-4 text-theme-primary">Especialidades &amp; Serviços</h2>
+                <p class="text-theme-secondary max-w-xl mx-auto">Filtre por frente de atuação para ver o que entrego em vídeo e design ou solicite um pacote sob medida.</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12" id="filter-buttons">
+                <button onclick="filterServices('all')" data-filter="all" class="tab-btn tab-active px-5 py-2.5 rounded-xl text-sm font-medium">
+                    Todos os Serviços
+                </button>
+                <button onclick="filterServices('video')" data-filter="video" class="tab-btn px-5 py-2.5 rounded-xl text-sm font-medium">
+                    🎬 VideoMaker &amp; Edição
+                </button>
+                <button onclick="filterServices('design')" data-filter="design" class="tab-btn px-5 py-2.5 rounded-xl text-sm font-medium">
+                    🎨 Flyers &amp; Design Esportivo
+                </button>
+                <button onclick="filterServices('pacotes')" data-filter="pacotes" class="tab-btn px-5 py-2.5 rounded-xl text-sm font-medium">
+                    ⚡ Criativos &amp; Identidade
+                </button>
+            </div>
+
+            <!-- Grid de Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="services-grid">
+
+                <!-- Card 1: VideoMaker -->
+                <div class="service-card glass-card rounded-2xl p-8 flex flex-col justify-between" data-category="video">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-2xl">
+                                🎬
+                            </div>
+                            <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/25 text-[11px] font-semibold text-cyan-400">
+                                Foco Principal
+                            </span>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Audiovisual &amp; Retenção</span>
+                        <h3 class="text-2xl font-bold mt-1 mb-4 text-theme-primary">VideoMaker &amp; Edição</h3>
+                        <p class="text-theme-secondary text-sm leading-relaxed mb-6">
+                            Edição profissional com ritmo acelerado, cortes precisos e acabamento cinematográfico para prender a atenção nos primeiros segundos.
+                        </p>
+                        <ul class="space-y-3 text-sm text-theme-secondary mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span>Reels, TikTok e Shorts de alta retenção</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span>Vídeos esportivos, highlights e pós-jogos</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span>Color grading, sound design e legendas dinâmicas</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span>Vídeos promocionais e criativos para anúncios</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForQuote('VideoMaker & Edição de Vídeos')" class="w-full py-3 rounded-xl theme-input hover:border-cyan-400 font-semibold text-sm transition">
+                        Orçar Edição de Vídeo →
+                    </button>
+                </div>
+
+                <!-- Card 2: Flyers & Design Esportivo -->
+                <div class="service-card glass-card rounded-2xl p-8 flex flex-col justify-between" data-category="design">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-violet-500/10 border border-violet-500/25 flex items-center justify-center text-2xl mb-6">
+                            🎨
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-violet-400">Artes &amp; Esportes</span>
+                        <h3 class="text-2xl font-bold mt-1 mb-4 text-theme-primary">Flyers &amp; Design Esportivo</h3>
+                        <p class="text-theme-secondary text-sm leading-relaxed mb-6">
+                            Direção de arte especializada no universo esportivo e em eventos, com manipulação avançada de imagem e identidade forte.
+                        </p>
+                        <ul class="space-y-3 text-sm text-theme-secondary mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span>Flyers de Game Day, Matchday e finais</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span>Artes para atletas, escolinhas, times e copas</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span>Design de uniformes esportivos e mascotes</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span>Wallpapers e peças comemorativas personalizadas</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForQuote('Flyers & Design Esportivo')" class="w-full py-3 rounded-xl theme-input hover:border-violet-400 font-semibold text-sm transition">
+                        Orçar Flyers &amp; Artes →
+                    </button>
+                </div>
+
+                <!-- Card 3: Criativos & Identidade -->
+                <div class="service-card glass-card rounded-2xl p-8 flex flex-col justify-between" data-category="pacotes">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center text-2xl mb-6">
+                            ⚡
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Comercial &amp; Social Media</span>
+                        <h3 class="text-2xl font-bold mt-1 mb-4 text-theme-primary">Criativos &amp; Pacotes</h3>
+                        <p class="text-theme-secondary text-sm leading-relaxed mb-6">
+                            Soluções completas unindo vídeo e design gráfico para empresas, academias, lojas e marcas que precisam de constância.
+                        </p>
+                        <ul class="space-y-3 text-sm text-theme-secondary mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-emerald-400 mt-0.5">✓</span>
+                                <span>Pacotes mensais (Vídeos + Flyers para Social Media)</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-emerald-400 mt-0.5">✓</span>
+                                <span>Criativos para academias, lojas e marcas</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-emerald-400 mt-0.5">✓</span>
+                                <span>Padronização visual de feed e destaques</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-emerald-400 mt-0.5">✓</span>
+                                <span>Disponibilidade Freelance e Full-time (BR / PT)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceForQuote('Pacote Completo (Vídeo + Design)')" class="w-full py-3 rounded-xl theme-input hover:border-emerald-400 font-semibold text-sm transition">
+                        Orçar Pacote Completo →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio & Nichos -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 surface-secondary border-t border-theme">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-12">
+                <span class="text-xs font-semibold uppercase tracking-wider text-violet-400">Projetos &amp; Presença Digital</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-theme-primary">Portfólio, Nichos e Entregas</h2>
+                <p class="text-theme-secondary mt-3 max-w-2xl">
+                    Com base em Fortaleza (CE) e projetos para o Brasil e Portugal, combino edição de vídeo e design gráfico com foco em impacto visual.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Coluna Projetos -->
+                <div class="glass-card rounded-2xl p-8">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2 text-theme-primary">
+                        <span class="text-cyan-400">🏆</span> Segmentos e Projetos em Destaque
+                    </h3>
+                    <div class="space-y-6 border-l-2 border-theme pl-5">
+                        <div class="relative">
+                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-cyan-400"></span>
+                            <span class="text-xs text-cyan-400 font-semibold">Esportes &amp; Campeonatos</span>
+                            <h4 class="font-bold text-theme-primary">Futebol, Futsal &amp; Futevôlei</h4>
+                            <p class="text-sm text-theme-secondary mt-1">
+                                Cobertura visual de campeonatos, Matchdays, finais e identidade para equipes e escolinhas (como Copinha 2026, Bulls Futsal, Copa JRC e Escolinha RF).
+                            </p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-violet-500"></span>
+                            <span class="text-xs text-violet-400 font-semibold">Marcas &amp; Negócios</span>
+                            <h4 class="font-bold text-theme-primary">Comercial, Fitness &amp; Lojas</h4>
+                            <p class="text-sm text-theme-secondary mt-1">
+                                Desenvolvimento de criativos e peças promocionais para academias (Gym Academy), lojas (Loja JRC) e marcas parceiras no Brasil e em Portugal (Clyma PT).
+                            </p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-emerald-400"></span>
+                            <span class="text-xs text-emerald-400 font-semibold">Portfólio Verificado</span>
+                            <h4 class="font-bold text-theme-primary">Acesso Direto às Obras Publicadas</h4>
+                            <div class="flex flex-wrap gap-2 mt-3">
+                                <a href="https://www.instagram.com/lyncondesigner?gwpx=cTF6NnRjYXNpcHU%3D&utm_source=qr" target="_blank" rel="noopener"
+                                   class="px-3 py-1.5 rounded-lg theme-badge text-xs font-medium hover:text-cyan-400 transition">
+                                    📸 Instagram (@lyncondesigner)
+                                </a>
+                                <a href="https://www.behance.net/ymto" target="_blank" rel="noopener"
+                                   class="px-3 py-1.5 rounded-lg theme-badge text-xs font-medium hover:text-cyan-400 transition">
+                                    🎨 Behance (behance.net/ymto)
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Contato Direto & Formatos -->
+                <div id="contato" class="space-y-8">
+                    <div class="glass-card rounded-2xl p-8">
+                        <h3 class="text-xl font-bold mb-5 flex items-center gap-2 text-theme-primary">
+                            <span class="text-violet-400">🎥</span> Formatos de Entrega
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                            <div class="p-3.5 rounded-xl theme-badge">
+                                <p class="font-semibold text-theme-primary">Reels &amp; Vídeos Curtos</p>
+                                <p class="text-xs text-theme-muted mt-0.5">Formato vertical 9:16 • Alta retenção</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl theme-badge">
+                                <p class="font-semibold text-theme-primary">Flyers &amp; Matchdays</p>
+                                <p class="text-xs text-theme-muted mt-0.5">Feed, Stories e peças para eventos</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl theme-badge">
+                                <p class="font-semibold text-theme-primary">Uniformes &amp; Mascotes</p>
+                                <p class="text-xs text-theme-muted mt-0.5">Identidade visual para equipes</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl theme-badge">
+                                <p class="font-semibold text-theme-primary">Atendimento BR / PT</p>
+                                <p class="text-xs text-theme-muted mt-0.5">Freelance por demanda ou mensal</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Canais de Contato Direto -->
+                    <div class="glass-card rounded-2xl p-8">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-theme-primary">
+                            <span class="text-emerald-400">💬</span> Canais de Contato Direto
+                        </h3>
+                        <p class="text-sm text-theme-secondary mb-5">
+                            Prefere chamar diretamente? Clique abaixo para iniciar uma conversa no WhatsApp sobre seu projeto de vídeo ou design:
+                        </p>
+                        <a id="contact-wa-btn" href="https://wa.me/558888856219" target="_blank" rel="noopener"
+                           class="block w-full px-5 py-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-semibold text-sm text-center hover:bg-emerald-500 hover:text-zinc-950 transition">
+                            💬 Conversar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Orçamento (Integrado ao Google Sheets) -->
+    <section id="orcamento" class="py-24 px-4 sm:px-6 border-t border-theme relative">
+        <div class="max-w-3xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 sm:p-12 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-semibold mb-3">
+                        Atendimento Direto • Orçamentos
+                    </span>
+                    <h2 class="text-3xl font-bold text-theme-primary">Solicite seu Orçamento</h2>
+                    <p class="text-theme-secondary text-sm mt-2">
+                        Preencha seus dados abaixo. Sua solicitação vai direto para a planilha de atendimento do Ronald Lyncon.
+                    </p>
+                </div>
+
+                <form id="lead-form" class="space-y-5">
+                    <div>
+                        <label for="lead-name" class="block text-sm font-medium text-theme-secondary mb-1.5">Seu Nome Completo *</label>
+                        <input type="text" id="lead-name" required placeholder="Ex: Carlos Eduardo"
+                            class="theme-input w-full px-4 py-3 rounded-xl">
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-1.5 gap-2 flex-wrap">
+                            <label for="lead-niche" class="block text-sm font-medium text-theme-secondary">Projeto, Time ou Empresa *</label>
+                            <label class="inline-flex items-center gap-2 text-xs text-cyan-400 cursor-pointer select-none">
+                                <input type="checkbox" id="no-company-check" class="rounded text-cyan-500 focus:ring-0">
+                                <span>Projeto pessoal / Perfil individual</span>
+                            </label>
+                        </div>
+                        <input type="text" id="lead-niche" required placeholder="Ex: Campeonato de Futsal, Academia, Loja, Perfil de Atleta..."
+                            class="theme-input w-full px-4 py-3 rounded-xl">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="lead-phone" class="block text-sm font-medium text-theme-secondary mb-1.5">Telefone / WhatsApp *</label>
+                            <input type="tel" id="lead-phone" required placeholder="(85) 99999-9999" maxlength="15"
+                                class="theme-input w-full px-4 py-3 rounded-xl">
+                        </div>
+                        <div>
+                            <label for="lead-service" class="block text-sm font-medium text-theme-secondary mb-1.5">Serviço de Interesse</label>
+                            <select id="lead-service" class="theme-input w-full px-4 py-3 rounded-xl">
+                                <option value="VideoMaker & Edição de Vídeos">VideoMaker &amp; Edição de Vídeos</option>
+                                <option value="Flyers & Design Esportivo">Flyers &amp; Design Esportivo</option>
+                                <option value="Pacote Completo (Vídeo + Design)">Pacote Completo (Vídeo + Design)</option>
+                                <option value="Uniformes / Identidade Visual">Uniformes / Identidade Visual</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="lead-details" class="block text-sm font-medium text-theme-secondary mb-1.5">Detalhes do Projeto (opcional)</label>
+                        <textarea id="lead-details" rows="3" placeholder="Ex: Preciso de 4 Reels por semana ou flyer para final de campeonato no domingo..."
+                            class="theme-input w-full px-4 py-3 rounded-xl resize-none"></textarea>
+                    </div>
+
+                    <button type="submit" id="submit-btn"
+                        class="w-full py-4 rounded-xl btn-gradient font-bold text-base shadow-lg flex items-center justify-center gap-2">
+                        <span>Enviar Solicitação de Orçamento</span>
+                    </button>
+                </form>
+
+                <!-- Feedback de Sucesso -->
+                <div id="form-feedback" class="hidden mt-6 p-5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm text-center">
+                    <p class="font-semibold text-base mb-1">✅ Solicitação enviada com sucesso!</p>
+                    <p class="text-theme-secondary">Seus dados foram registrados na planilha de atendimento. Em breve retornaremos pelo WhatsApp informado.</p>
+                    <a id="direct-wa-btn" href="#" target="_blank" rel="noopener"
+                       class="inline-block mt-3 px-4 py-2 rounded-lg bg-emerald-500 text-zinc-950 font-semibold text-xs hover:bg-emerald-400 transition">
+                        Agilizar atendimento pelo WhatsApp →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-theme py-10 px-4 sm:px-6 text-sm text-theme-muted">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+                <p class="text-theme-primary font-semibold">Ronald Lyncon (@lyncondesigner) • VideoMaker &amp; Graphic Designer</p>
+                <p class="text-xs mt-1">Fortaleza – CE • Atendimento Brasil &amp; Portugal</p>
+            </div>
+            <div class="flex items-center gap-3">
+                <button onclick="openAdminModal()" class="text-xs theme-badge hover:border-cyan-400 hover:text-cyan-400 transition flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-medium">
+                    🎬 Monitoramento do Lyncon • Google Sheets
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Monitoramento do Lyncon (Google Sheets) -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="glass-card modal-animate rounded-2xl max-w-5xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+            <div class="p-6 border-b border-theme flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <h3 class="text-xl font-bold text-theme-primary">Monitoramento do Lyncon — Google Sheets</h3>
+                    <p class="text-xs text-emerald-400 mt-0.5" id="db-status-label">Aguardando autenticação</p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="refresh-btn" onclick="fetchSheetsLeads()" class="hidden px-3.5 py-2 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 text-xs font-semibold transition">
+                        🔄 Atualizar
+                    </button>
+                    <button id="export-btn" onclick="exportLeadsCSV()" class="hidden px-3.5 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 text-xs font-semibold transition">
+                        📥 Exportar CSV
+                    </button>
+                    <button onclick="closeAdminModal()" class="w-8 h-8 rounded-lg theme-badge flex items-center justify-center hover:text-rose-400 transition">
+                        ✕
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tela de Senha -->
+            <div id="admin-pin-screen" class="p-10 text-center">
+                <p class="text-sm text-theme-secondary mb-4">Digite a senha de monitoramento do Lyncon para acessar os leads:</p>
+                <div class="flex justify-center gap-2 max-w-sm mx-auto">
+                    <input type="password" id="admin-pin-input" placeholder="Digite a senha"
+                        class="theme-input w-full px-4 py-2.5 rounded-xl text-center tracking-wider">
+                    <button onclick="unlockAdmin()" class="px-5 py-2.5 rounded-xl btn-gradient font-semibold text-sm">
+                        Entrar
+                    </button>
+                </div>
+                <p id="pin-error" class="text-xs text-rose-400 mt-3 hidden">Senha incorreta. Tente novamente.</p>
+            </div>
+
+            <!-- Painel de Monitoramento -->
+            <div id="admin-leads-screen" class="hidden p-6 overflow-y-auto flex-1 space-y-5">
+                <!-- Resumo Rápido -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-xl theme-badge">
+                        <p class="text-xs text-theme-muted">Total de Solicitações</p>
+                        <p id="kpi-total" class="text-2xl font-bold text-theme-primary mt-1">0</p>
+                    </div>
+                    <div class="p-4 rounded-xl theme-badge">
+                        <p class="text-xs text-theme-muted">Serviço Mais Pedido</p>
+                        <p id="kpi-top-service" class="text-sm font-bold text-cyan-400 mt-2 truncate">-</p>
+                    </div>
+                    <div class="p-4 rounded-xl theme-badge">
+                        <p class="text-xs text-theme-muted">Último Lead</p>
+                        <p id="kpi-last-lead" class="text-sm font-bold text-emerald-400 mt-2 truncate">-</p>
+                    </div>
+                </div>
+
+                <!-- Filtro de Busca -->
+                <div>
+                    <input type="text" id="lead-search-input" oninput="filterLeadsTable()" placeholder="Buscar por nome, projeto ou serviço..."
+                        class="theme-input w-full px-4 py-2.5 rounded-xl text-sm">
+                </div>
+
+                <!-- Tabela -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead>
+                            <tr class="border-b border-theme text-theme-muted text-xs uppercase">
+                                <th class="py-3 px-3">Data</th>
+                                <th class="py-3 px-3">Nome</th>
+                                <th class="py-3 px-3">Projeto / Empresa</th>
+                                <th class="py-3 px-3">Telefone</th>
+                                <th class="py-3 px-3">Serviço</th>
+                                <th class="py-3 px-3">Detalhes</th>
+                                <th class="py-3 px-3 text-right">Contato</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leads-table-body" class="divide-y divide-zinc-800/40 text-theme-primary">
+                            <tr>
+                                <td colspan="7" class="py-8 text-center text-theme-muted">Carregando registros...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // CONFIGURAÇÕES PRINCIPAIS (Substitua após implantar o codigo.gs e inserir o WhatsApp)
+        // =========================================================================
+        const GOOGLE_SHEETS_WEBAPP_URL = "COLE_AQUI_A_URL_DO_SEU_GOOGLE_APPS_SCRIPT";
+        const LYNCON_WHATSAPP_NUMBER = "558888856219"; // Ex: 558888856219 (DDI + DDD + Número)
+        const MONITORAMENTO_SENHA = "lyconvideo2026";
+        const LOCAL_STORAGE_KEY = "lyncon_videomaker_leads_backup";
+
+        let cachedLeads = [];
+
+        // Link direto para conversar no WhatsApp
+        const contactWaBtn = document.getElementById('contact-wa-btn');
+        if (contactWaBtn) {
+            const introMsg = encodeURIComponent("Olá Lyncon! Vi seu portfólio e gostaria de conversar sobre um projeto de vídeo/design.");
+            contactWaBtn.href = `https://wa.me/${LYNCON_WHATSAPP_NUMBER}?text=${introMsg}`;
+        }
+
+        // =========================================================================
+        // ALTERNÂNCIA LIGHT / DARK MODE (Padrão: Dark)
+        // =========================================================================
+        function applyTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('lyncon_theme', theme);
+            const icon = document.getElementById('theme-icon');
+            const label = document.getElementById('theme-label');
+            if (theme === 'light') {
+                icon.textContent = '🌙';
+                label.textContent = 'Dark';
+            } else {
+                icon.textContent = '☀️';
+                label.textContent = 'Light';
+            }
+        }
+
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme') || 'dark';
+            applyTheme(current === 'dark' ? 'light' : 'dark');
+        }
+
+        // Inicializa tema salvo (ou mantém dark como padrão)
+        applyTheme(localStorage.getItem('lyncon_theme') || 'dark');
+
+        // =========================================================================
+        // MÁSCARA DE TELEFONE & CHECKBOX
+        // =========================================================================
+        const phoneInput = document.getElementById('lead-phone');
+        phoneInput.addEventListener('input', (e) => {
+            let v = e.target.value.replace(/\D/g, '').slice(0, 11);
+            if (v.length > 6) {
+                v = `(${v.slice(0, 2)}) ${v.slice(2, 7)}-${v.slice(7)}`;
+            } else if (v.length > 2) {
+                v = `(${v.slice(0, 2)}) ${v.slice(2)}`;
+            } else if (v.length > 0) {
+                v = `(${v}`;
+            }
+            e.target.value = v;
+        });
+
+        const noCompanyCheck = document.getElementById('no-company-check');
+        const nicheInput = document.getElementById('lead-niche');
+        noCompanyCheck.addEventListener('change', (e) => {
+            if (e.target.checked) {
+                nicheInput.value = "Projeto pessoal / Perfil individual";
+                nicheInput.readOnly = true;
+                nicheInput.classList.add('opacity-60');
+            } else {
+                nicheInput.value = "";
+                nicheInput.readOnly = false;
+                nicheInput.classList.remove('opacity-60');
+                nicheInput.focus();
+            }
+        });
+
+        // =========================================================================
+        // ENVIO DO FORMULÁRIO PARA GOOGLE SHEETS (via Apps Script)
+        // =========================================================================
+        const leadForm = document.getElementById('lead-form');
+        leadForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            btn.disabled = true;
+            btn.innerHTML = '<span>Gravando solicitação...</span>';
+
+            const leadData = {
+                dataFormatada: new Date().toLocaleString('pt-BR'),
+                nome: document.getElementById('lead-name').value.trim(),
+                nicho: document.getElementById('lead-niche').value.trim(),
+                telefone: document.getElementById('lead-phone').value.trim(),
+                servico: document.getElementById('lead-service').value,
+                detalhes: document.getElementById('lead-details').value.trim() || "-"
+            };
+
+            try {
+                // Salva backup local imediato
+                const localLeads = JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY) || '[]');
+                localLeads.unshift(leadData);
+                localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(localLeads));
+
+                // Envia para o Google Sheets se a URL estiver configurada
+                if (GOOGLE_SHEETS_WEBAPP_URL.startsWith("https://script.google.com/")) {
+                    await fetch(GOOGLE_SHEETS_WEBAPP_URL, {
+                        method: "POST",
+                        mode: "no-cors",
+                        headers: { "Content-Type": "text/plain;charset=utf-8" },
+                        body: JSON.stringify(leadData)
+                    });
+                }
+
+                const msg = encodeURIComponent(
+                    `Olá Lyncon! Acabei de solicitar um orçamento pelo seu portfólio.\n\n*Nome:* ${leadData.nome}\n*Projeto/Empresa:* ${leadData.nicho}\n*Serviço:* ${leadData.servico}\n*Detalhes:* ${leadData.detalhes}`
+                );
+                document.getElementById('direct-wa-btn').href = `https://wa.me/${LYNCON_WHATSAPP_NUMBER}?text=${msg}`;
+
+                document.getElementById('form-feedback').classList.remove('hidden');
+                leadForm.reset();
+                nicheInput.readOnly = false;
+                nicheInput.classList.remove('opacity-60');
+            } catch (err) {
+                alert("Erro ao enviar solicitação. Verifique sua conexão e tente novamente.");
+                console.error(err);
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<span>Enviar Solicitação de Orçamento</span>';
+            }
+        });
+
+        // =========================================================================
+        // MONITORAMENTO DO LYNCON (LEITURA DO GOOGLE SHEETS + KPIs + CSV)
+        // =========================================================================
+        async function fetchSheetsLeads() {
+            const tbody = document.getElementById('leads-table-body');
+            const statusLabel = document.getElementById('db-status-label');
+            tbody.innerHTML = '<tr><td colspan="7" class="py-8 text-center text-theme-muted">Sincronizando dados com o Google Sheets...</td></tr>';
+
+            if (GOOGLE_SHEETS_WEBAPP_URL.startsWith("https://script.google.com/")) {
+                try {
+                    const response = await fetch(GOOGLE_SHEETS_WEBAPP_URL);
+                    const data = await response.json();
+                    if (Array.isArray(data)) {
+                        statusLabel.textContent = `Conectado ao Google Sheets • ${data.length} registro(s)`;
+                        statusLabel.className = "text-xs text-emerald-400 mt-0.5";
+                        cachedLeads = data;
+                        updateKPIs(data);
+                        renderLeadsTable(data);
+                        return;
+                    }
+                } catch (err) {
+                    console.warn("Falha ao buscar planilha, usando cache local:", err);
+                }
+            }
+
+            const localLeads = JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY) || '[]');
+            statusLabel.textContent = GOOGLE_SHEETS_WEBAPP_URL.startsWith("https://script.google.com/")
+                ? "Exibindo registros em cache local"
+                : "Modo local (configure a URL do Apps Script no index.html)";
+            statusLabel.className = "text-xs text-amber-400 mt-0.5";
+            cachedLeads = localLeads;
+            updateKPIs(localLeads);
+            renderLeadsTable(localLeads);
+        }
+
+        function updateKPIs(leads) {
+            document.getElementById('kpi-total').textContent = leads.length;
+            document.getElementById('kpi-last-lead').textContent = leads.length ? `${leads[0].nome} (${leads[0].dataFormatada || '-'})` : '-';
+
+            if (!leads.length) {
+                document.getElementById('kpi-top-service').textContent = '-';
+                return;
+            }
+            const counts = {};
+            leads.forEach(l => {
+                const s = l.servico || 'Outro';
+                counts[s] = (counts[s] || 0) + 1;
+            });
+            const top = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+            document.getElementById('kpi-top-service').textContent = `${top[0]} (${top[1]})`;
+        }
+
+        function filterLeadsTable() {
+            const q = document.getElementById('lead-search-input').value.trim().toLowerCase();
+            if (!q) {
+                renderLeadsTable(cachedLeads);
+                return;
+            }
+            const filtered = cachedLeads.filter(l =>
+                `${l.nome} ${l.nicho} ${l.servico} ${l.detalhes}`.toLowerCase().includes(q)
+            );
+            renderLeadsTable(filtered);
+        }
+
+        function renderLeadsTable(leads) {
+            const tbody = document.getElementById('leads-table-body');
+            if (!leads.length) {
+                tbody.innerHTML = '<tr><td colspan="7" class="py-8 text-center text-theme-muted">Nenhum lead encontrado.</td></tr>';
+                return;
+            }
+            tbody.innerHTML = leads.map(lead => {
+                const cleanPhone = String(lead.telefone || '').replace(/\D/g, '');
+                const waText = encodeURIComponent(
+                    `Olá ${lead.nome}, tudo bem? Aqui é o Ronald Lyncon (@lyncondesigner). Recebi sua solicitação de orçamento sobre ${lead.servico} (${lead.nicho})!`
+                );
+                return `
+                    <tr class="hover:bg-cyan-500/5 transition">
+                        <td class="py-3 px-3 text-xs text-theme-muted whitespace-nowrap">${lead.dataFormatada || '-'}</td>
+                        <td class="py-3 px-3 font-medium text-theme-primary">${lead.nome}</td>
+                        <td class="py-3 px-3 text-theme-secondary">${lead.nicho}</td>
+                        <td class="py-3 px-3 text-cyan-400 whitespace-nowrap">${lead.telefone}</td>
+                        <td class="py-3 px-3 text-xs text-theme-secondary">${lead.servico || '-'}</td>
+                        <td class="py-3 px-3 text-xs text-theme-muted max-w-[200px] truncate" title="${lead.detalhes || ''}">${lead.detalhes || '-'}</td>
+                        <td class="py-3 px-3 text-right whitespace-nowrap">
+                            <a href="https://wa.me/55${cleanPhone}?text=${waText}" target="_blank" rel="noopener"
+                               class="inline-block px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500 hover:text-zinc-950 text-xs font-semibold transition">
+                                Chamar no WhatsApp
+                            </a>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function exportLeadsCSV() {
+            if (!cachedLeads.length) return alert("Não há leads para exportar.");
+            const headers = ["Data", "Nome", "Projeto/Empresa", "Telefone", "Servico", "Detalhes"];
+            const rows = cachedLeads.map(l => [
+                `"${(l.dataFormatada || '').replace(/"/g, '""')}"`,
+                `"${(l.nome || '').replace(/"/g, '""')}"`,
+                `"${(l.nicho || '').replace(/"/g, '""')}"`,
+                `"${(l.telefone || '').replace(/"/g, '""')}"`,
+                `"${(l.servico || '').replace(/"/g, '""')}"`,
+                `"${(l.detalhes || '').replace(/"/g, '""')}"`
+            ].join(","));
+            const csvContent = "data:text/csv;charset=utf-8," + [headers.join(","), ...rows].join("\n");
+            const link = document.createElement("a");
+            link.setAttribute("href", encodeURI(csvContent));
+            link.setAttribute("download", "leads_lyncon_videomaker.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // =========================================================================
+        // FILTROS E MODAL DE MONITORAMENTO
+        // =========================================================================
+        function filterServices(category) {
+            const buttons = document.querySelectorAll('#filter-buttons button');
+            buttons.forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.add('tab-active');
+                } else {
+                    btn.classList.remove('tab-active');
+                }
+            });
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                card.style.display = (category === 'all' || card.dataset.category === category) ? 'flex' : 'none';
+            });
+        }
+
+        function selectServiceForQuote(serviceName) {
+            document.getElementById('lead-service').value = serviceName;
+            document.getElementById('orcamento').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('lead-name').focus(), 550);
+        }
+
+        function openAdminModal() {
+            document.getElementById('admin-modal').classList.remove('hidden');
+            document.getElementById('admin-pin-input').focus();
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+        }
+
+        function unlockAdmin() {
+            const senha = document.getElementById('admin-pin-input').value;
+            if (senha === MONITORAMENTO_SENHA) {
+                document.getElementById('admin-pin-screen').classList.add('hidden');
+                document.getElementById('admin-leads-screen').classList.remove('hidden');
+                document.getElementById('refresh-btn').classList.remove('hidden');
+                document.getElementById('export-btn').classList.remove('hidden');
+                document.getElementById('pin-error').classList.add('hidden');
+                fetchSheetsLeads();
+            } else {
+                document.getElementById('pin-error').classList.remove('hidden');
+            }
+        }
+
+        document.getElementById('admin-pin-input').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') unlockAdmin();
+        });
+    </script>
+</body>
+</html>

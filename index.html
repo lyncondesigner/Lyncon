@@ -601,6 +601,27 @@
         ];
         let currentArtIdx = 0;
 
+        // Fallback automático caso as imagens estejam na raiz ou na pasta ARTES DO PERFIL/
+        document.querySelectorAll('#arts-grid .art-card img').forEach((img, idx) => {
+            img.addEventListener('error', function handleImgError() {
+                const filename = this.getAttribute('src').split('/').pop();
+                const step = Number(this.dataset.fallbackStep || 0);
+                if (step === 0) {
+                    this.dataset.fallbackStep = '1';
+                    this.src = filename;
+                    if (galleryItems[idx]) galleryItems[idx].src = filename;
+                } else if (step === 1) {
+                    this.dataset.fallbackStep = '2';
+                    const altPath = 'ARTES DO PERFIL/' + filename;
+                    this.src = altPath;
+                    if (galleryItems[idx]) galleryItems[idx].src = altPath;
+                } else {
+                    this.removeEventListener('error', handleImgError);
+                }
+            });
+        });
+
+
         function filterArts(cat) {
             document.querySelectorAll('#art-filter-buttons button').forEach(btn => {
                 btn.classList.toggle('tab-active', btn.dataset.artFilter === cat);

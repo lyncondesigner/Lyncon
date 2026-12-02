@@ -191,10 +191,13 @@
                 </div>
                 <div class="flex flex-wrap gap-2" id="art-filter-buttons">
                     <button onclick="filterArts('all')" data-art-filter="all" class="tab-btn tab-active px-4 py-2 rounded-xl text-xs font-semibold">
-                        Todas (10)
+                        Todas (20)
+                    </button>
+                    <button onclick="filterArts('social')" data-art-filter="social" class="tab-btn px-4 py-2 rounded-xl text-xs font-semibold">
+                        📱 Social Media (9)
                     </button>
                     <button onclick="filterArts('futebol')" data-art-filter="futebol" class="tab-btn px-4 py-2 rounded-xl text-xs font-semibold">
-                        ⚽ Futebol (7)
+                        ⚽ Futebol (8)
                     </button>
                     <button onclick="filterArts('basquete')" data-art-filter="basquete" class="tab-btn px-4 py-2 rounded-xl text-xs font-semibold">
                         🏀 Basquete / NBA (3)
@@ -210,69 +213,139 @@
                 </button>
                 <div class="carousel-track" id="arts-grid">
                 <div class="art-card" data-art-cat="futebol" onclick="openLightbox(0)">
+                    <img src="artes/futebol-neymar-convocado.jpg" alt="Flyer Seleção Brasileira - Neymar Jr Convocado" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Neymar Jr — Convocado</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(1)">
+                    <img src="artes/social-academia-mente.jpg" alt="Social Media Gym Academy - O corpo alcança" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Gym Academy — Fitness</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(2)">
+                    <img src="artes/social-ariel-maternidade.jpg" alt="Social Media Advocacia - Salário Maternidade" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Ariel Barros — Advocacia</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(3)">
                     <img src="artes/4d34af168697109.643f25a2c459f.png" alt="Flyer Champions League - Manchester City vs Bayern Munich" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Man. City x Bayern</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(1)">
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(4)">
+                    <img src="artes/social-imob-melissa.jpg" alt="Social Media Multiverso Imob - Boas-vindas" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Multiverso Imob — Boas-vindas</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(5)">
+                    <img src="artes/social-academia-hipertrofia.jpg" alt="Social Media Gym Academy - Hipertrofia" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Gym Academy — Hipertrofia</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(6)">
+                    <img src="artes/social-contabilidade-ir.jpg" alt="Social Media Contabilidade - Imposto de Renda" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Contabilidade — Imposto de Renda</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(7)">
                     <img src="artes/ca30b7168697109.643f25a26362f.png" alt="Flyer Fluminense vs Flamengo" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Fluminense x Flamengo</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(2)">
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(8)">
+                    <img src="artes/social-ariel-inss.jpg" alt="Social Media Advocacia - Auxílio-Acidente INSS" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Ariel Barros — INSS</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(9)">
+                    <img src="artes/social-imob-convite.jpg" alt="Social Media Multiverso Imob e IBRESP - Convite" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Multiverso Imob — Evento</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(10)">
+                    <img src="artes/social-academia-motivacao.jpg" alt="Social Media Gym Academy - Motivação" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Gym Academy — Motivação</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="social" onclick="openLightbox(11)">
+                    <img src="artes/social-ariel-horario.jpg" alt="Social Media Advocacia - Horário de Funcionamento" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Social Media</span>
+                        <p class="text-xs font-semibold text-white">Ariel Barros — Informativo</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(12)">
                     <img src="artes/37c730168697109.6440a3ce1eca4.png" alt="Flyer Brasil vs Croácia" loading="lazy">
                     <div class="art-overlay">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Seleção</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Brasil x Croácia</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(3)">
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(13)">
                     <img src="artes/14a0d6168697109.6440a3cb533e7.jpg" alt="Flyer Monaco x PSG" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Monaco x PSG</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(4)">
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(14)">
                     <img src="artes/1c8ea8168697109.6440a3cd140ab.jpg" alt="Flyer Arsenal vs Everton" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Arsenal x Everton</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(5)">
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(15)">
                     <img src="artes/00a3b3168697109.6440a3cd12ec1.jpg" alt="Flyer Manchester United vs Barcelona" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Man. United x Barcelona</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(6)">
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(16)">
                     <img src="artes/fdc25b168697109.643f2bfd7234a.png" alt="Flyer Nice vs PSG" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
                         <p class="text-xs font-semibold text-white">Nice x PSG</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(7)">
+                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(17)">
                     <img src="artes/57dfc1168697109.6476187266ff0.png" alt="Flyer NBA Lakers vs Denver Nuggets" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">NBA</span>
                         <p class="text-xs font-semibold text-white">Lakers x Nuggets</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(8)">
+                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(18)">
                     <img src="artes/e43ed0168697109.643f2bfdd532f.png" alt="Flyer NBA Warriors vs Thunder" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">NBA</span>
                         <p class="text-xs font-semibold text-white">Warriors x Thunder</p>
                     </div>
                 </div>
-                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(9)">
+                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(19)">
                     <img src="artes/eb67de168697109.64761873bb846.png" alt="Flyer NBA Celtics vs Miami Heat" loading="lazy">
                     <div class="art-overlay">
                         <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">NBA</span>
@@ -588,8 +661,18 @@
         // GALERIA DE ARTES & LIGHTBOX
         // =========================================================================
         const galleryItems = [
+            { src: "artes/futebol-neymar-convocado.jpg", title: "Seleção Brasileira — Neymar Jr Convocado" },
+            { src: "artes/social-academia-mente.jpg", title: "Social Media — Gym Academy (Motivacional)" },
+            { src: "artes/social-ariel-maternidade.jpg", title: "Social Media — Ariel Barros Advocacia (Salário Maternidade)" },
             { src: "artes/4d34af168697109.643f25a2c459f.png", title: "Champions League — Man. City x Bayern Munich" },
+            { src: "artes/social-imob-melissa.jpg", title: "Social Media — Multiverso Imob (Boas-vindas)" },
+            { src: "artes/social-academia-hipertrofia.jpg", title: "Social Media — Gym Academy (Hipertrofia)" },
+            { src: "artes/social-contabilidade-ir.jpg", title: "Social Media — Contabilidade (Imposto de Renda)" },
             { src: "artes/ca30b7168697109.643f25a26362f.png", title: "Clássico — Fluminense x Flamengo" },
+            { src: "artes/social-ariel-inss.jpg", title: "Social Media — Ariel Barros Advocacia (Auxílio-Acidente)" },
+            { src: "artes/social-imob-convite.jpg", title: "Social Media — Multiverso Imob & IBRESP (Convite)" },
+            { src: "artes/social-academia-motivacao.jpg", title: "Social Media — Gym Academy (Hábito)" },
+            { src: "artes/social-ariel-horario.jpg", title: "Social Media — Ariel Barros Advocacia (Horário)" },
             { src: "artes/37c730168697109.6440a3ce1eca4.png", title: "Seleção — Brasil x Croácia" },
             { src: "artes/14a0d6168697109.6440a3cb533e7.jpg", title: "Ligue 1 — Monaco x PSG" },
             { src: "artes/1c8ea8168697109.6440a3cd140ab.jpg", title: "Premier League — Arsenal x Everton" },

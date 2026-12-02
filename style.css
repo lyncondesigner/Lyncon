@@ -1,45 +1,47 @@
 /* ==========================================================================
-   Portfólio Ronald Lyncon (@lyncondesigner) — VideoMaker & Graphic Designer
-   Tema padrão: Dark Studio | Suporte completo a Light / Dark Mode
+   Portfólio Lyncon Designer (@lyncondesigner) — Nicho Esportivo & Social Media
+   Paleta oficial: Azul #00befc & Branco #ffffff | Alternância Dark / Light
    ========================================================================== */
 
 :root,
 [data-theme="dark"] {
-    --bg-primary: #060609;
-    --bg-secondary: #0c0c12;
-    --bg-surface: rgba(18, 18, 26, 0.78);
-    --bg-input: rgba(12, 12, 18, 0.92);
-    --bg-badge: rgba(24, 24, 34, 0.9);
-    --text-primary: #f4f4f5;
-    --text-secondary: #a1a1aa;
-    --text-muted: #71717a;
-    --border-subtle: rgba(255, 255, 255, 0.08);
-    --border-strong: rgba(255, 255, 255, 0.16);
-    --accent-primary: #06b6d4;
-    --accent-secondary: #8b5cf6;
-    --accent-glow: rgba(6, 182, 212, 0.16);
-    --card-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.65);
-    --hero-radial: radial-gradient(circle at 80% 10%, rgba(139, 92, 246, 0.16), transparent 50%),
-                   radial-gradient(circle at 15% 20%, rgba(6, 182, 212, 0.14), transparent 45%);
+    --bg-primary: #05080f;
+    --bg-secondary: #0a101d;
+    --bg-surface: rgba(13, 20, 36, 0.82);
+    --bg-input: rgba(8, 13, 24, 0.94);
+    --bg-badge: rgba(0, 190, 252, 0.10);
+    --text-primary: #ffffff;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border-subtle: rgba(255, 255, 255, 0.10);
+    --border-strong: rgba(0, 190, 252, 0.45);
+    --accent-primary: #00befc;
+    --accent-secondary: #ffffff;
+    --accent-dark: #0095c7;
+    --accent-glow: rgba(0, 190, 252, 0.22);
+    --card-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.7);
+    --hero-radial: radial-gradient(circle at 80% 10%, rgba(0, 190, 252, 0.18), transparent 50%),
+                   radial-gradient(circle at 15% 25%, rgba(255, 255, 255, 0.06), transparent 45%);
 }
 
 [data-theme="light"] {
-    --bg-primary: #f4f6fb;
-    --bg-secondary: #ffffff;
-    --bg-surface: rgba(255, 255, 255, 0.88);
-    --bg-input: #f8fafc;
-    --bg-badge: #e2e8f0;
-    --text-primary: #0f172a;
-    --text-secondary: #475569;
+    --bg-primary: #ffffff;
+    --bg-secondary: #f4f9ff;
+    --bg-surface: rgba(255, 255, 255, 0.94);
+    --bg-input: #f8fbff;
+    --bg-badge: rgba(0, 190, 252, 0.10);
+    --text-primary: #0a1628;
+    --text-secondary: #334155;
     --text-muted: #64748b;
-    --border-subtle: rgba(15, 23, 42, 0.09);
-    --border-strong: rgba(15, 23, 42, 0.18);
-    --accent-primary: #0284c7;
-    --accent-secondary: #7c3aed;
-    --accent-glow: rgba(2, 132, 199, 0.12);
-    --card-shadow: 0 18px 40px -15px rgba(15, 23, 42, 0.12);
-    --hero-radial: radial-gradient(circle at 80% 10%, rgba(124, 58, 237, 0.10), transparent 50%),
-                   radial-gradient(circle at 15% 20%, rgba(2, 132, 199, 0.10), transparent 45%);
+    --border-subtle: rgba(0, 190, 252, 0.20);
+    --border-strong: rgba(0, 190, 252, 0.55);
+    --accent-primary: #00befc;
+    --accent-secondary: #0088b8;
+    --accent-dark: #0095c7;
+    --accent-glow: rgba(0, 190, 252, 0.18);
+    --card-shadow: 0 18px 40px -15px rgba(0, 140, 200, 0.14);
+    --hero-radial: radial-gradient(circle at 80% 10%, rgba(0, 190, 252, 0.14), transparent 50%),
+                   radial-gradient(circle at 15% 25%, rgba(0, 190, 252, 0.08), transparent 45%);
 }
 
 * {
@@ -113,26 +115,45 @@ h1, h2, h3, h4, .font-display {
     color: var(--text-muted);
 }
 
+.text-brand {
+    color: #00befc;
+}
+
 .border-theme {
     border-color: var(--border-subtle);
 }
 
+.border-brand {
+    border-color: rgba(0, 190, 252, 0.35);
+}
+
+.bg-brand-soft {
+    background-color: rgba(0, 190, 252, 0.12);
+    border-color: rgba(0, 190, 252, 0.32);
+}
+
 .gradient-text {
-    background: linear-gradient(135deg, #22d3ee 0%, #60a5fa 45%, #a855f7 100%);
+    background: linear-gradient(135deg, #00befc 0%, #7ce3ff 50%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+[data-theme="light"] .gradient-text {
+    background: linear-gradient(135deg, #0095c7 0%, #00befc 65%, #38d2ff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .btn-gradient {
-    background: linear-gradient(135deg, #06b6d4 0%, #6366f1 55%, #8b5cf6 100%);
+    background: linear-gradient(135deg, #00befc 0%, #0095c7 100%);
     color: #ffffff;
     transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-gradient:hover {
-    opacity: 0.94;
+    opacity: 0.95;
     transform: translateY(-1px);
-    box-shadow: 0 12px 28px -8px rgba(99, 102, 241, 0.45);
+    box-shadow: 0 12px 28px -8px rgba(0, 190, 252, 0.55);
 }
 
 .tab-btn {
@@ -144,17 +165,17 @@ h1, h2, h3, h4, .font-display {
 
 .tab-btn:hover {
     color: var(--text-primary);
-    border-color: var(--border-strong);
+    border-color: #00befc;
 }
 
 .tab-active {
-    background: linear-gradient(135deg, #0891b2, #7c3aed) !important;
-    color: #ffffff !important;
-    border-color: transparent !important;
-    box-shadow: 0 8px 20px -6px rgba(124, 58, 237, 0.45);
+    background: #00befc !important;
+    color: #05080f !important;
+    font-weight: 700 !important;
+    border-color: #00befc !important;
+    box-shadow: 0 8px 20px -6px rgba(0, 190, 252, 0.5);
 }
 
-/* Botão de tema Light/Dark */
 .theme-toggle-btn {
     background-color: var(--bg-surface);
     border: 1px solid var(--border-subtle);
@@ -163,7 +184,52 @@ h1, h2, h3, h4, .font-display {
 }
 
 .theme-toggle-btn:hover {
-    border-color: var(--accent-primary);
+    border-color: #00befc;
+}
+
+/* Galeria 4:5 para Flyers */
+.art-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    aspect-ratio: 4 / 5;
+    cursor: pointer;
+    transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.art-card:hover {
+    transform: translateY(-4px);
+    border-color: #00befc;
+    box-shadow: 0 16px 34px -12px rgba(0, 190, 252, 0.35);
+}
+
+.art-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.art-card:hover img {
+    transform: scale(1.04);
+}
+
+.art-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(5, 8, 15, 0.92) 0%, rgba(5, 8, 15, 0.25) 45%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1rem;
+}
+
+.art-card:hover .art-overlay {
+    opacity: 1;
 }
 
 /* Animação sutil do modal */
@@ -193,6 +259,93 @@ h1, h2, h3, h4, .font-display {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: var(--border-strong);
+    background: rgba(0, 190, 252, 0.4);
     border-radius: 9999px;
+}
+
+/* Carrossel de Artes */
+.carousel-wrapper {
+    position: relative;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 0.25rem 0.125rem 0.75rem;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-track .art-card {
+    flex: 0 0 72%;
+    scroll-snap-align: start;
+}
+
+@media (min-width: 640px) {
+    .carousel-track .art-card {
+        flex: 0 0 calc((100% - 1rem) / 2);
+    }
+}
+
+@media (min-width: 768px) {
+    .carousel-track .art-card {
+        flex: 0 0 calc((100% - 2rem) / 3);
+    }
+}
+
+@media (min-width: 1024px) {
+    .carousel-track .art-card {
+        flex: 0 0 calc((100% - 3rem) / 4);
+    }
+}
+
+.carousel-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 9999px;
+    background: rgba(5, 8, 15, 0.82);
+    border: 1px solid rgba(0, 190, 252, 0.55);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.carousel-nav-btn:hover {
+    background: #00befc;
+    color: #05080f;
+    border-color: #00befc;
+}
+
+.carousel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: var(--border-strong);
+    opacity: 0.45;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.carousel-dot.active {
+    width: 24px;
+    background: #00befc;
+    opacity: 1;
 }

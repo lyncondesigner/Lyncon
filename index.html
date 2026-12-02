@@ -10,21 +10,21 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="antialiased selection:bg-cyan-500 selection:text-white">
+<body class="antialiased selection:bg-[#00befc] selection:text-[#05080f]">
 
     <!-- Navbar -->
     <header class="fixed top-0 w-full z-40 glass-card border-b border-theme">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
             <a href="#" class="font-display font-bold text-xl tracking-tight flex items-center gap-2.5 text-theme-primary">
                 <span class="w-9 h-9 rounded-xl btn-gradient flex items-center justify-center text-white text-sm font-bold shadow-md">LD</span>
-                <span>Lyncon<span class="text-cyan-400"> Designer</span></span>
+                <span>Lyncon<span class="text-brand"> Designer</span></span>
             </a>
 
             <nav class="hidden md:flex items-center gap-7 text-sm text-theme-secondary">
-                <a href="#servicos" class="hover:text-cyan-400 transition">Especialidades</a>
-                <a href="#portfolio" class="hover:text-cyan-400 transition">Portfólio &amp; Nichos</a>
-                <a href="#contato" class="hover:text-cyan-400 transition">Contato</a>
-                <a href="#orcamento" class="hover:text-cyan-400 transition">Orçamento</a>
+                <a href="#servicos" class="hover:text-[#00befc] transition">Especialidades</a>
+                <a href="#artes" class="hover:text-[#00befc] transition">Galeria de Artes</a>
+                <a href="#portfolio" class="hover:text-[#00befc] transition">Nichos &amp; Contato</a>
+                <a href="#orcamento" class="hover:text-[#00befc] transition">Orçamento</a>
             </nav>
 
             <div class="flex items-center gap-2.5">
@@ -44,7 +44,7 @@
     <section class="pt-32 pb-20 px-4 sm:px-6 relative overflow-hidden hero-bg">
         <div class="max-w-6xl mx-auto text-center">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full theme-badge text-xs font-medium mb-6">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="w-2 h-2 rounded-full bg-[#00befc] animate-pulse"></span>
                 <span>🇧🇷🇵🇹 Brasil &amp; Portugal • Flyers Esportivos &amp; Social Media</span>
             </div>
 
@@ -54,26 +54,26 @@
             </h1>
 
             <p class="max-w-2xl mx-auto text-theme-secondary text-base sm:text-lg mb-10 leading-relaxed">
-                Olá, sou <strong class="text-theme-primary">Lyncon Designer</strong> (<a href="https://www.instagram.com/lyncondesigner?gwpx=cTF6NnRjYXNpcHU%3D&utm_source=qr" target="_blank" rel="noopener" class="text-cyan-400 hover:underline">@lyncondesigner</a>). Produzo flyers esportivos de alto impacto e conteúdos estratégicos de Social Media (edição de Reels e artes) para atletas, times, campeonatos e perfis digitais.
+                Olá, sou <strong class="text-theme-primary">Lyncon Designer</strong> (<a href="https://www.instagram.com/lyncondesigner?gwpx=cTF6NnRjYXNpcHU%3D&utm_source=qr" target="_blank" rel="noopener" class="text-brand hover:underline">@lyncondesigner</a>). Produzo flyers esportivos de alto impacto e conteúdos estratégicos de Social Media para atletas, times, campeonatos e perfis digitais.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#orcamento" class="w-full sm:w-auto px-8 py-3.5 rounded-xl btn-gradient font-semibold shadow-xl">
                     Solicitar Orçamento
                 </a>
-                <a href="https://www.behance.net/ymto" target="_blank" rel="noopener"
-                   class="w-full sm:w-auto px-8 py-3.5 rounded-xl glass-card text-theme-primary font-medium hover:border-cyan-400/50 transition">
-                    Ver Portfólio no Behance ↗
+                <a href="#artes"
+                   class="w-full sm:w-auto px-8 py-3.5 rounded-xl glass-card text-theme-primary font-medium hover:border-[#00befc] transition">
+                    Ver Artes do Portfólio ↓
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Serviços (Apenas Nicho Esportivo & Social Media) -->
+    <!-- Serviços (Nicho Esportivo & Social Media) -->
     <section id="servicos" class="py-20 px-4 sm:px-6 border-t border-theme">
         <div class="max-w-5xl mx-auto">
             <div class="text-center mb-12">
-                <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Frentes de Atuação</span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-brand">Frentes de Atuação</span>
                 <h2 class="text-3xl sm:text-4xl font-bold mt-2 mb-4 text-theme-primary">Especialidades &amp; Serviços</h2>
                 <p class="text-theme-secondary max-w-xl mx-auto">Atuação focada em design esportivo e produção para redes sociais. Escolha uma frente abaixo para filtrar ou solicitar orçamento.</p>
             </div>
@@ -94,42 +94,42 @@
             <!-- Grid de Cards -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="services-grid">
 
-                <!-- Card 1: Nicho Esportivo (Flyers & Design) -->
+                <!-- Card 1: Nicho Esportivo -->
                 <div class="service-card glass-card rounded-2xl p-8 flex flex-col justify-between" data-category="esportivo">
                     <div>
                         <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/25 flex items-center justify-center text-2xl">
+                            <div class="w-12 h-12 rounded-xl bg-brand-soft border flex items-center justify-center text-2xl">
                                 🏆
                             </div>
-                            <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/25 text-[11px] font-semibold text-cyan-400">
+                            <span class="px-2.5 py-1 rounded-md bg-brand-soft border text-[11px] font-semibold text-brand">
                                 Especialidade Principal
                             </span>
                         </div>
-                        <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Flyers &amp; Design Esportivo</span>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-brand">Flyers &amp; Design Esportivo</span>
                         <h3 class="text-2xl font-bold mt-1 mb-4 text-theme-primary">Nicho Esportivo</h3>
                         <p class="text-theme-secondary text-sm leading-relaxed mb-6">
-                            Direção de arte e manipulação de imagem especializada em futebol, futsal, futevôlei, atletas, escolinhas e campeonatos.
+                            Direção de arte e manipulação de imagem especializada em futebol, basquete, futsal, atletas, escolinhas e campeonatos.
                         </p>
                         <ul class="space-y-3 text-sm text-theme-secondary mb-8">
                             <li class="flex items-start gap-2.5">
-                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Flyers de Game Day, Matchday, escalação e finais</span>
                             </li>
                             <li class="flex items-start gap-2.5">
-                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Artes para atletas, escolinhas, times e campeonatos</span>
                             </li>
                             <li class="flex items-start gap-2.5">
-                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Design de uniformes esportivos, mascotes e copas</span>
                             </li>
                             <li class="flex items-start gap-2.5">
-                                <span class="text-cyan-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Artes comemorativas e wallpapers personalizados</span>
                             </li>
                         </ul>
                     </div>
-                    <button onclick="selectServiceForQuote('Flyers & Design Esportivo')" class="w-full py-3 rounded-xl theme-input hover:border-cyan-400 font-semibold text-sm transition">
+                    <button onclick="selectServiceForQuote('Flyers & Design Esportivo')" class="w-full py-3 rounded-xl theme-input hover:border-[#00befc] font-semibold text-sm transition">
                         Orçar Nicho Esportivo →
                     </button>
                 </div>
@@ -138,38 +138,38 @@
                 <div class="service-card glass-card rounded-2xl p-8 flex flex-col justify-between" data-category="social">
                     <div>
                         <div class="flex items-center justify-between mb-6">
-                            <div class="w-12 h-12 rounded-xl bg-violet-500/10 border border-violet-500/25 flex items-center justify-center text-2xl">
+                            <div class="w-12 h-12 rounded-xl bg-brand-soft border flex items-center justify-center text-2xl">
                                 📱
                             </div>
-                            <span class="px-2.5 py-1 rounded-md bg-violet-500/10 border border-violet-500/25 text-[11px] font-semibold text-violet-400">
+                            <span class="px-2.5 py-1 rounded-md bg-brand-soft border text-[11px] font-semibold text-brand">
                                 Retenção &amp; Presença
                             </span>
                         </div>
-                        <span class="text-xs font-semibold uppercase tracking-wider text-violet-400">Reels, Feed &amp; Stories</span>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-brand">Reels, Feed &amp; Stories</span>
                         <h3 class="text-2xl font-bold mt-1 mb-4 text-theme-primary">Social Media</h3>
                         <p class="text-theme-secondary text-sm leading-relaxed mb-6">
                             Edição de vídeos curtos e criação de artes estratégicas para manter seu perfil ativo, profissional e com alta retenção.
                         </p>
                         <ul class="space-y-3 text-sm text-theme-secondary mb-8">
                             <li class="flex items-start gap-2.5">
-                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Reels, TikTok e Shorts com cortes rítmicos e legendas</span>
                             </li>
                             <li class="flex items-start gap-2.5">
-                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Color grading, sound design e motion para engajamento</span>
                             </li>
                             <li class="flex items-start gap-2.5">
-                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Artes para feed, stories, destaques e carrosséis</span>
                             </li>
                             <li class="flex items-start gap-2.5">
-                                <span class="text-violet-400 mt-0.5">✓</span>
+                                <span class="text-brand mt-0.5">✓</span>
                                 <span>Pacotes mensais ou demandas avulsas (BR / PT)</span>
                             </li>
                         </ul>
                     </div>
-                    <button onclick="selectServiceForQuote('Social Media (Reels & Artes)')" class="w-full py-3 rounded-xl theme-input hover:border-violet-400 font-semibold text-sm transition">
+                    <button onclick="selectServiceForQuote('Social Media (Reels & Artes)')" class="w-full py-3 rounded-xl theme-input hover:border-[#00befc] font-semibold text-sm transition">
                         Orçar Social Media →
                     </button>
                 </div>
@@ -178,51 +178,154 @@
         </div>
     </section>
 
-    <!-- Portfólio & Nichos -->
-    <section id="portfolio" class="py-20 px-4 sm:px-6 surface-secondary border-t border-theme">
+    <!-- Galeria de Artes do Portfólio -->
+    <section id="artes" class="py-20 px-4 sm:px-6 surface-secondary border-t border-theme">
         <div class="max-w-6xl mx-auto">
-            <div class="mb-12">
-                <span class="text-xs font-semibold uppercase tracking-wider text-violet-400">Projetos &amp; Presença Digital</span>
-                <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-theme-primary">Portfólio, Nichos e Entregas</h2>
-                <p class="text-theme-secondary mt-3 max-w-2xl">
-                    Com base em Fortaleza (CE) e projetos para Brasil e Portugal, foco em entregas de alto impacto no nicho esportivo e em Social Media.
-                </p>
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-brand">Trabalhos Recentes</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-theme-primary">Galeria de Artes</h2>
+                    <p class="text-theme-secondary mt-2 max-w-xl text-sm sm:text-base">
+                        Clique em qualquer flyer abaixo para visualizar em tela cheia.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2" id="art-filter-buttons">
+                    <button onclick="filterArts('all')" data-art-filter="all" class="tab-btn tab-active px-4 py-2 rounded-xl text-xs font-semibold">
+                        Todas (10)
+                    </button>
+                    <button onclick="filterArts('futebol')" data-art-filter="futebol" class="tab-btn px-4 py-2 rounded-xl text-xs font-semibold">
+                        ⚽ Futebol (7)
+                    </button>
+                    <button onclick="filterArts('basquete')" data-art-filter="basquete" class="tab-btn px-4 py-2 rounded-xl text-xs font-semibold">
+                        🏀 Basquete / NBA (3)
+                    </button>
+                </div>
             </div>
 
+            <!-- Carrossel das 10 artes -->
+            <div class="carousel-wrapper">
+                <button type="button" onclick="scrollCarousel(-1)" aria-label="Arte anterior"
+                    class="carousel-nav-btn left-2 sm:-left-4">
+                    ‹
+                </button>
+                <div class="carousel-track" id="arts-grid">
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(0)">
+                    <img src="artes/4d34af168697109.643f25a2c459f.png" alt="Flyer Champions League - Manchester City vs Bayern Munich" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Man. City x Bayern</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(1)">
+                    <img src="artes/ca30b7168697109.643f25a26362f.png" alt="Flyer Fluminense vs Flamengo" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Fluminense x Flamengo</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(2)">
+                    <img src="artes/37c730168697109.6440a3ce1eca4.png" alt="Flyer Brasil vs Croácia" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Seleção</span>
+                        <p class="text-xs font-semibold text-white">Brasil x Croácia</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(3)">
+                    <img src="artes/14a0d6168697109.6440a3cb533e7.jpg" alt="Flyer Monaco x PSG" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Monaco x PSG</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(4)">
+                    <img src="artes/1c8ea8168697109.6440a3cd140ab.jpg" alt="Flyer Arsenal vs Everton" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Arsenal x Everton</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(5)">
+                    <img src="artes/00a3b3168697109.6440a3cd12ec1.jpg" alt="Flyer Manchester United vs Barcelona" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Man. United x Barcelona</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="futebol" onclick="openLightbox(6)">
+                    <img src="artes/fdc25b168697109.643f2bfd7234a.png" alt="Flyer Nice vs PSG" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">Futebol</span>
+                        <p class="text-xs font-semibold text-white">Nice x PSG</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(7)">
+                    <img src="artes/57dfc1168697109.6476187266ff0.png" alt="Flyer NBA Lakers vs Denver Nuggets" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">NBA</span>
+                        <p class="text-xs font-semibold text-white">Lakers x Nuggets</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(8)">
+                    <img src="artes/e43ed0168697109.643f2bfdd532f.png" alt="Flyer NBA Warriors vs Thunder" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">NBA</span>
+                        <p class="text-xs font-semibold text-white">Warriors x Thunder</p>
+                    </div>
+                </div>
+                <div class="art-card" data-art-cat="basquete" onclick="openLightbox(9)">
+                    <img src="artes/eb67de168697109.64761873bb846.png" alt="Flyer NBA Celtics vs Miami Heat" loading="lazy">
+                    <div class="art-overlay">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-[#00befc]">NBA</span>
+                        <p class="text-xs font-semibold text-white">Celtics x Heat</p>
+                    </div>
+                </div>
+                </div>
+                <button type="button" onclick="scrollCarousel(1)" aria-label="Próxima arte"
+                    class="carousel-nav-btn right-2 sm:-right-4">
+                    ›
+                </button>
+            </div>
+            <div class="flex items-center justify-center gap-2 mt-4" id="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- Portfólio & Contato -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 border-t border-theme">
+        <div class="max-w-6xl mx-auto">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 <!-- Coluna Projetos -->
                 <div class="glass-card rounded-2xl p-8">
                     <h3 class="text-xl font-bold mb-6 flex items-center gap-2 text-theme-primary">
-                        <span class="text-cyan-400">🏆</span> Nichos de Atuação
+                        <span class="text-brand">🏆</span> Nichos de Atuação
                     </h3>
                     <div class="space-y-6 border-l-2 border-theme pl-5">
                         <div class="relative">
-                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-cyan-400"></span>
-                            <span class="text-xs text-cyan-400 font-semibold">Nicho Esportivo</span>
-                            <h4 class="font-bold text-theme-primary">Flyers &amp; Identidade para Futebol, Futsal e Futevôlei</h4>
+                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-[#00befc]"></span>
+                            <span class="text-xs text-brand font-semibold">Nicho Esportivo</span>
+                            <h4 class="font-bold text-theme-primary">Flyers &amp; Identidade para Esportes</h4>
                             <p class="text-sm text-theme-secondary mt-1">
-                                Flyers de Matchday, finais, design de uniformes e peças visuais para atletas, equipes e escolinhas (como Copinha 2026, Bulls Futsal, Copa JRC e Escolinha RF).
+                                Flyers de Matchday, Game Day, finais, design de uniformes e peças visuais para atletas, equipes, campeonatos e marcas esportivas.
                             </p>
                         </div>
                         <div class="relative">
-                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-violet-500"></span>
-                            <span class="text-xs text-violet-400 font-semibold">Social Media</span>
+                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-[#00befc]"></span>
+                            <span class="text-xs text-brand font-semibold">Social Media</span>
                             <h4 class="font-bold text-theme-primary">Reels, Conteúdo &amp; Padronização Visual</h4>
                             <p class="text-sm text-theme-secondary mt-1">
                                 Edição dinâmica de Reels e peças visuais para feed, stories e destaques, fortalecendo a identidade e o alcance de perfis no Instagram e TikTok.
                             </p>
                         </div>
                         <div class="relative">
-                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-emerald-400"></span>
-                            <span class="text-xs text-emerald-400 font-semibold">Portfólio Verificado</span>
+                            <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-[#00befc]"></span>
+                            <span class="text-xs text-brand font-semibold">Portfólio Verificado</span>
                             <h4 class="font-bold text-theme-primary">Acesso Direto às Obras Publicadas</h4>
                             <div class="flex flex-wrap gap-2 mt-3">
                                 <a href="https://www.instagram.com/lyncondesigner?gwpx=cTF6NnRjYXNpcHU%3D&utm_source=qr" target="_blank" rel="noopener"
-                                   class="px-3 py-1.5 rounded-lg theme-badge text-xs font-medium hover:text-cyan-400 transition">
+                                   class="px-3 py-1.5 rounded-lg theme-badge text-xs font-medium hover:text-[#00befc] transition">
                                     📸 Instagram (@lyncondesigner)
                                 </a>
                                 <a href="https://www.behance.net/ymto" target="_blank" rel="noopener"
-                                   class="px-3 py-1.5 rounded-lg theme-badge text-xs font-medium hover:text-cyan-400 transition">
+                                   class="px-3 py-1.5 rounded-lg theme-badge text-xs font-medium hover:text-[#00befc] transition">
                                     🎨 Behance (behance.net/ymto)
                                 </a>
                             </div>
@@ -234,16 +337,16 @@
                 <div id="contato" class="space-y-8">
                     <div class="glass-card rounded-2xl p-8">
                         <h3 class="text-xl font-bold mb-5 flex items-center gap-2 text-theme-primary">
-                            <span class="text-violet-400">🎥</span> Formatos de Entrega
+                            <span class="text-brand">⚡</span> Formatos de Entrega
                         </h3>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
                             <div class="p-3.5 rounded-xl theme-badge">
-                                <p class="font-semibold text-theme-primary">Reels &amp; Vídeos Curtos</p>
-                                <p class="text-xs text-theme-muted mt-0.5">Formato vertical 9:16 • Alta retenção</p>
-                            </div>
-                            <div class="p-3.5 rounded-xl theme-badge">
                                 <p class="font-semibold text-theme-primary">Flyers &amp; Matchdays</p>
                                 <p class="text-xs text-theme-muted mt-0.5">Artes esportivas para feed e stories</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl theme-badge">
+                                <p class="font-semibold text-theme-primary">Reels &amp; Vídeos Curtos</p>
+                                <p class="text-xs text-theme-muted mt-0.5">Formato vertical 9:16 • Alta retenção</p>
                             </div>
                             <div class="p-3.5 rounded-xl theme-badge">
                                 <p class="font-semibold text-theme-primary">Social Media Mensal</p>
@@ -256,16 +359,16 @@
                         </div>
                     </div>
 
-                    <!-- Canais de Contato Direto -->
+                    <!-- Contato Direto -->
                     <div class="glass-card rounded-2xl p-8">
                         <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-theme-primary">
-                            <span class="text-emerald-400">💬</span> Contato Direto
+                            <span class="text-brand">💬</span> Contato Direto
                         </h3>
                         <p class="text-sm text-theme-secondary mb-5">
                             Prefere chamar diretamente? Clique abaixo para iniciar uma conversa no WhatsApp sobre seu projeto esportivo ou de Social Media:
                         </p>
                         <a id="contact-wa-btn" href="https://wa.me/558888856219" target="_blank" rel="noopener"
-                           class="block w-full px-5 py-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-semibold text-sm text-center hover:bg-emerald-500 hover:text-zinc-950 transition">
+                           class="block w-full px-5 py-3.5 rounded-xl btn-gradient font-semibold text-sm text-center shadow-lg">
                             💬 Conversar no WhatsApp
                         </a>
                     </div>
@@ -275,11 +378,11 @@
     </section>
 
     <!-- Formulário de Orçamento (Integrado ao Google Sheets) -->
-    <section id="orcamento" class="py-24 px-4 sm:px-6 border-t border-theme relative">
+    <section id="orcamento" class="py-24 px-4 sm:px-6 surface-secondary border-t border-theme relative">
         <div class="max-w-3xl mx-auto">
             <div class="glass-card rounded-3xl p-8 sm:p-12 shadow-2xl">
                 <div class="text-center mb-8">
-                    <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-semibold mb-3">
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-soft border text-brand text-xs font-semibold mb-3">
                         Atendimento Direto • Orçamentos
                     </span>
                     <h2 class="text-3xl font-bold text-theme-primary">Solicite seu Orçamento</h2>
@@ -298,8 +401,8 @@
                     <div>
                         <div class="flex items-center justify-between mb-1.5 gap-2 flex-wrap">
                             <label for="lead-niche" class="block text-sm font-medium text-theme-secondary">Time, Campeonato ou Perfil *</label>
-                            <label class="inline-flex items-center gap-2 text-xs text-cyan-400 cursor-pointer select-none">
-                                <input type="checkbox" id="no-company-check" class="rounded text-cyan-500 focus:ring-0">
+                            <label class="inline-flex items-center gap-2 text-xs text-brand cursor-pointer select-none">
+                                <input type="checkbox" id="no-company-check" class="rounded accent-[#00befc] focus:ring-0">
                                 <span>Perfil pessoal / Atleta individual</span>
                             </label>
                         </div>
@@ -336,11 +439,11 @@
                 </form>
 
                 <!-- Feedback de Sucesso -->
-                <div id="form-feedback" class="hidden mt-6 p-5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm text-center">
-                    <p class="font-semibold text-base mb-1">✅ Solicitação enviada com sucesso!</p>
+                <div id="form-feedback" class="hidden mt-6 p-5 rounded-xl bg-brand-soft border text-theme-primary text-sm text-center">
+                    <p class="font-semibold text-base text-brand mb-1">✅ Solicitação enviada com sucesso!</p>
                     <p class="text-theme-secondary">Seus dados foram registrados na planilha de atendimento. Em breve retornaremos pelo WhatsApp informado.</p>
                     <a id="direct-wa-btn" href="#" target="_blank" rel="noopener"
-                       class="inline-block mt-3 px-4 py-2 rounded-lg bg-emerald-500 text-zinc-950 font-semibold text-xs hover:bg-emerald-400 transition">
+                       class="inline-block mt-3 px-5 py-2.5 rounded-lg btn-gradient font-semibold text-xs">
                         Agilizar atendimento pelo WhatsApp →
                     </a>
                 </div>
@@ -356,12 +459,29 @@
                 <p class="text-xs mt-1">Fortaleza – CE • Atendimento Brasil &amp; Portugal</p>
             </div>
             <div class="flex items-center gap-3">
-                <button onclick="openAdminModal()" class="text-xs theme-badge hover:border-cyan-400 hover:text-cyan-400 transition flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-medium">
-                    🎬 Monitoramento do Lyncon • Google Sheets
+                <button onclick="openAdminModal()" class="text-xs theme-badge hover:border-[#00befc] hover:text-[#00befc] transition flex items-center gap-1.5 px-3.5 py-2 rounded-xl font-medium">
+                    📊 Monitoramento do Lyncon • Google Sheets
                 </button>
             </div>
         </div>
     </footer>
+
+    <!-- Lightbox de Artes -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox(event)">
+        <div class="relative max-w-xl w-full modal-animate" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-11 right-0 w-9 h-9 rounded-full bg-white/10 hover:bg-[#00befc] hover:text-[#05080f] text-white flex items-center justify-center font-bold transition">
+                ✕
+            </button>
+            <img id="lightbox-img" src="" alt="" class="w-full max-h-[82vh] object-contain rounded-2xl border border-[#00befc]/40 shadow-2xl">
+            <div class="mt-3 flex items-center justify-between text-white text-sm">
+                <span id="lightbox-caption" class="font-semibold text-[#00befc]"></span>
+                <div class="flex gap-2">
+                    <button onclick="navigateLightbox(-1)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#00befc] hover:text-[#05080f] text-xs font-semibold transition">← Anterior</button>
+                    <button onclick="navigateLightbox(1)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#00befc] hover:text-[#05080f] text-xs font-semibold transition">Próxima →</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Modal Monitoramento do Lyncon (Google Sheets) -->
     <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
@@ -369,13 +489,13 @@
             <div class="p-6 border-b border-theme flex flex-wrap items-center justify-between gap-3">
                 <div>
                     <h3 class="text-xl font-bold text-theme-primary">Monitoramento — Lyncon Designer</h3>
-                    <p class="text-xs text-emerald-400 mt-0.5" id="db-status-label">Aguardando autenticação</p>
+                    <p class="text-xs text-brand mt-0.5" id="db-status-label">Aguardando autenticação</p>
                 </div>
                 <div class="flex items-center gap-2">
-                    <button id="refresh-btn" onclick="fetchSheetsLeads()" class="hidden px-3.5 py-2 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 text-xs font-semibold transition">
+                    <button id="refresh-btn" onclick="fetchSheetsLeads()" class="hidden px-3.5 py-2 rounded-lg bg-brand-soft border text-brand hover:opacity-80 text-xs font-semibold transition">
                         🔄 Atualizar
                     </button>
-                    <button id="export-btn" onclick="exportLeadsCSV()" class="hidden px-3.5 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 text-xs font-semibold transition">
+                    <button id="export-btn" onclick="exportLeadsCSV()" class="hidden px-3.5 py-2 rounded-lg bg-brand-soft border text-brand hover:opacity-80 text-xs font-semibold transition">
                         📥 Exportar CSV
                     </button>
                     <button onclick="closeAdminModal()" class="w-8 h-8 rounded-lg theme-badge flex items-center justify-center hover:text-rose-400 transition">
@@ -407,11 +527,11 @@
                     </div>
                     <div class="p-4 rounded-xl theme-badge">
                         <p class="text-xs text-theme-muted">Serviço Mais Pedido</p>
-                        <p id="kpi-top-service" class="text-sm font-bold text-cyan-400 mt-2 truncate">-</p>
+                        <p id="kpi-top-service" class="text-sm font-bold text-brand mt-2 truncate">-</p>
                     </div>
                     <div class="p-4 rounded-xl theme-badge">
                         <p class="text-xs text-theme-muted">Último Lead</p>
-                        <p id="kpi-last-lead" class="text-sm font-bold text-emerald-400 mt-2 truncate">-</p>
+                        <p id="kpi-last-lead" class="text-sm font-bold text-theme-primary mt-2 truncate">-</p>
                     </div>
                 </div>
 
@@ -435,7 +555,7 @@
                                 <th class="py-3 px-3 text-right">Contato</th>
                             </tr>
                         </thead>
-                        <tbody id="leads-table-body" class="divide-y divide-zinc-800/40 text-theme-primary">
+                        <tbody id="leads-table-body" class="divide-y divide-white/10 text-theme-primary">
                             <tr>
                                 <td colspan="7" class="py-8 text-center text-theme-muted">Carregando registros...</td>
                             </tr>
@@ -453,7 +573,7 @@
         const GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbyRfBsNadss31SLhqoLBpCqlp-2Wn4XFKkyu6RVnp1DQTzV3M-6QSBIh2kNcD5a9YKspA/exec";
         const LYNCON_WHATSAPP_NUMBER = "558888856219"; // +55 88 8885-6219
         const MONITORAMENTO_SENHA = "lyconvideo2026";
-        const LOCAL_STORAGE_KEY = "lyncon_designer_leads_backup";
+        const LOCAL_STORAGE_KEY = "lycon_designer_leads_backup";
 
         let cachedLeads = [];
 
@@ -465,11 +585,110 @@
         }
 
         // =========================================================================
+        // GALERIA DE ARTES & LIGHTBOX
+        // =========================================================================
+        const galleryItems = [
+            { src: "artes/4d34af168697109.643f25a2c459f.png", title: "Champions League — Man. City x Bayern Munich" },
+            { src: "artes/ca30b7168697109.643f25a26362f.png", title: "Clássico — Fluminense x Flamengo" },
+            { src: "artes/37c730168697109.6440a3ce1eca4.png", title: "Seleção — Brasil x Croácia" },
+            { src: "artes/14a0d6168697109.6440a3cb533e7.jpg", title: "Ligue 1 — Monaco x PSG" },
+            { src: "artes/1c8ea8168697109.6440a3cd140ab.jpg", title: "Premier League — Arsenal x Everton" },
+            { src: "artes/00a3b3168697109.6440a3cd12ec1.jpg", title: "Europa League — Man. United x Barcelona" },
+            { src: "artes/fdc25b168697109.643f2bfd7234a.png", title: "Ligue 1 — Nice x PSG" },
+            { src: "artes/57dfc1168697109.6476187266ff0.png", title: "NBA — Lakers x Denver Nuggets" },
+            { src: "artes/e43ed0168697109.643f2bfdd532f.png", title: "NBA — Warriors x Thunder" },
+            { src: "artes/eb67de168697109.64761873bb846.png", title: "NBA — Celtics x Miami Heat" }
+        ];
+        let currentArtIdx = 0;
+
+        function filterArts(cat) {
+            document.querySelectorAll('#art-filter-buttons button').forEach(btn => {
+                btn.classList.toggle('tab-active', btn.dataset.artFilter === cat);
+            });
+            document.querySelectorAll('#arts-grid .art-card').forEach(card => {
+                card.style.display = (cat === 'all' || card.dataset.artCat === cat) ? 'block' : 'none';
+            });
+            const track = document.getElementById('arts-grid');
+            if (track) {
+                track.scrollTo({ left: 0, behavior: 'smooth' });
+            }
+            setTimeout(renderCarouselDots, 100);
+        }
+
+        function scrollCarousel(direction) {
+            const track = document.getElementById('arts-grid');
+            if (!track) return;
+            const step = Math.max(track.clientWidth * 0.78, 260);
+            track.scrollBy({ left: direction * step, behavior: 'smooth' });
+        }
+
+        function renderCarouselDots() {
+            const track = document.getElementById('arts-grid');
+            const dotsEl = document.getElementById('carousel-dots');
+            if (!track || !dotsEl) return;
+            const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+            const pages = maxScroll <= 10 ? 1 : Math.ceil(track.scrollWidth / Math.max(track.clientWidth * 0.85, 1));
+            dotsEl.innerHTML = '';
+            if (pages <= 1) return;
+            const activePage = Math.min(pages - 1, Math.round((track.scrollLeft / maxScroll) * (pages - 1)));
+            for (let i = 0; i < pages; i++) {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.ariaLabel = `Ir para página ${i + 1}`;
+                dot.className = 'carousel-dot' + (i === activePage ? ' active' : '');
+                dot.onclick = () => {
+                    track.scrollTo({ left: (maxScroll * i) / (pages - 1), behavior: 'smooth' });
+                };
+                dotsEl.appendChild(dot);
+            }
+        }
+
+        const artsTrack = document.getElementById('arts-grid');
+        if (artsTrack) {
+            artsTrack.addEventListener('scroll', () => {
+                window.requestAnimationFrame(renderCarouselDots);
+            });
+            window.addEventListener('resize', renderCarouselDots);
+            setTimeout(renderCarouselDots, 150);
+        }
+
+        function openLightbox(idx) {
+            currentArtIdx = idx;
+            updateLightbox();
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function updateLightbox() {
+            const item = galleryItems[currentArtIdx];
+            const img = document.getElementById('lightbox-img');
+            img.src = item.src;
+            img.alt = item.title;
+            document.getElementById('lightbox-caption').textContent = item.title;
+        }
+
+        function navigateLightbox(dir) {
+            currentArtIdx = (currentArtIdx + dir + galleryItems.length) % galleryItems.length;
+            updateLightbox();
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const lb = document.getElementById('lightbox-modal');
+            if (lb.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+
+        // =========================================================================
         // ALTERNÂNCIA LIGHT / DARK MODE (Padrão: Dark)
         // =========================================================================
         function applyTheme(theme) {
             document.documentElement.setAttribute('data-theme', theme);
-            localStorage.setItem('lyncon_theme', theme);
+            localStorage.setItem('lycon_theme', theme);
             const icon = document.getElementById('theme-icon');
             const label = document.getElementById('theme-label');
             if (theme === 'light') {
@@ -486,7 +705,7 @@
             applyTheme(current === 'dark' ? 'light' : 'dark');
         }
 
-        applyTheme(localStorage.getItem('lyncon_theme') || 'dark');
+        applyTheme(localStorage.getItem('lycon_theme') || 'dark');
 
         // =========================================================================
         // MÁSCARA DE TELEFONE & CHECKBOX
@@ -584,7 +803,7 @@
                     const data = await response.json();
                     if (Array.isArray(data)) {
                         statusLabel.textContent = `Conectado ao Google Sheets • ${data.length} registro(s)`;
-                        statusLabel.className = "text-xs text-emerald-400 mt-0.5";
+                        statusLabel.className = "text-xs text-brand mt-0.5";
                         cachedLeads = data;
                         updateKPIs(data);
                         renderLeadsTable(data);
@@ -596,9 +815,7 @@
             }
 
             const localLeads = JSON.parse(localStorage.getItem(LOCAL_STORAGE_KEY) || '[]');
-            statusLabel.textContent = GOOGLE_SHEETS_WEBAPP_URL.startsWith("https://script.google.com/")
-                ? "Exibindo registros em cache local"
-                : "Modo local (configure a URL do Apps Script no index.html)";
+            statusLabel.textContent = "Exibindo registros em cache local";
             statusLabel.className = "text-xs text-amber-400 mt-0.5";
             cachedLeads = localLeads;
             updateKPIs(localLeads);
@@ -646,16 +863,16 @@
                     `Olá ${lead.nome}, tudo bem? Aqui é o Lyncon Designer (@lyncondesigner). Recebi sua solicitação de orçamento sobre ${lead.servico} (${lead.nicho})!`
                 );
                 return `
-                    <tr class="hover:bg-cyan-500/5 transition">
+                    <tr class="hover:bg-[#00befc]/5 transition">
                         <td class="py-3 px-3 text-xs text-theme-muted whitespace-nowrap">${lead.dataFormatada || '-'}</td>
                         <td class="py-3 px-3 font-medium text-theme-primary">${lead.nome}</td>
                         <td class="py-3 px-3 text-theme-secondary">${lead.nicho}</td>
-                        <td class="py-3 px-3 text-cyan-400 whitespace-nowrap">${lead.telefone}</td>
+                        <td class="py-3 px-3 text-brand whitespace-nowrap">${lead.telefone}</td>
                         <td class="py-3 px-3 text-xs text-theme-secondary">${lead.servico || '-'}</td>
                         <td class="py-3 px-3 text-xs text-theme-muted max-w-[200px] truncate" title="${lead.detalhes || ''}">${lead.detalhes || '-'}</td>
                         <td class="py-3 px-3 text-right whitespace-nowrap">
                             <a href="https://wa.me/55${cleanPhone}?text=${waText}" target="_blank" rel="noopener"
-                               class="inline-block px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500 hover:text-zinc-950 text-xs font-semibold transition">
+                               class="inline-block px-3 py-1.5 rounded-lg bg-brand-soft border text-brand hover:bg-[#00befc] hover:text-[#05080f] text-xs font-semibold transition">
                                 Chamar no WhatsApp
                             </a>
                         </td>
@@ -688,13 +905,8 @@
         // FILTROS E MODAL DE MONITORAMENTO
         // =========================================================================
         function filterServices(category) {
-            const buttons = document.querySelectorAll('#filter-buttons button');
-            buttons.forEach(btn => {
-                if (btn.dataset.filter === category) {
-                    btn.classList.add('tab-active');
-                } else {
-                    btn.classList.remove('tab-active');
-                }
+            document.querySelectorAll('#filter-buttons button').forEach(btn => {
+                btn.classList.toggle('tab-active', btn.dataset.filter === category);
             });
 
             document.querySelectorAll('.service-card').forEach(card => {
